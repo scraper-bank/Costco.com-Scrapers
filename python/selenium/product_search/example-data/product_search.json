@@ -1,0 +1,741 @@
+{
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.costco.com/"
+    },
+    {
+      "name": "/",
+      "url": null
+    },
+    {
+      "name": "Search Results",
+      "url": null
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "nextPageUrl": null,
+    "previousPageUrl": null,
+    "totalPages": null
+  },
+  "products": [
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.09,
+        "reviewCount": 23,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Instant Savings",
+          "type": "deal"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Lenovo Slim 7i 14\" OLED Touchscreen Copilot+ PC - Aura Edition - Intel Core Ultra 7 Processor 258V - Windows 11 - 32 GB RAM - 1TB SSD",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/hv5v73jp2ngj94sbq8tfgf/4000362052-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Lenovo Slim 7i 14\" OLED Touchscreen Copilot+ PC - Aura Edition - Intel Core Ultra 7 Processor 258V - Windows 11 - 32 GB RAM - 1TB SSD",
+      "preDiscountPrice": 1199.99,
+      "price": 899.99,
+      "productId": "4000362052",
+      "promotions": [
+        {
+          "description": "After $300 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/lenovo-slim-7i-14-oled-touchscreen-copilot-pc---aura-edition---intel-core-ultra-7-processor-258v---windows-11---32-gb-ram---1tb-ssd.product.4000362052.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.34,
+        "reviewCount": 176,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell 16 Touchscreen Laptop - 16.0\" FHD+ 1920x1200 Touchscreen - Ryzen 7 250 - 16GB RAM - 1TB SSD - Windows 11 Home - Carbon Black",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/2bbw4swx3hwwcmv67sstsh97/4000372290-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell 16 Touchscreen Laptop - 16.0\" FHD+ 1920x1200 Touchscreen - Ryzen 7 250 - 16GB RAM - 1TB SSD - Windows 11 Home - Carbon Black",
+      "price": 749.99,
+      "productId": "4000372290",
+      "promotions": null,
+      "url": "https://www.costco.com/dell-16-touchscreen-laptop---160-fhd-1920x1200-touchscreen---ryzen-7-250---16gb-ram---1tb-ssd---windows-11-home---carbon-black.product.4000372290.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.24,
+        "reviewCount": 717,
+        "worstRating": 1
+      },
+      "availability": "out_of_stock",
+      "availabilityMessage": "Out of Stock",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell 15.6\" Touchscreen Laptop - Intel Core i7-1355U - FHD (1920x1080) - 16GB RAM - 1TB SSD - Windows 11",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/vk9x4n8vsbx35gqr84r98mx/4000406635-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell 15.6\" Touchscreen Laptop - Intel Core i7-1355U - FHD (1920x1080) - 16GB RAM - 1TB SSD - Windows 11",
+      "price": 649.99,
+      "productId": "4000406635",
+      "promotions": null,
+      "url": "https://www.costco.com/dell-156-touchscreen-laptop---intel-core-i7-1355u---fhd-1920x1080---16gb-ram---1tb-ssd---windows-11.product.4000406635.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 2.82,
+        "reviewCount": 22,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP 17.3\" HD+ Touchscreen Laptop - AMD Ryzen 5 7430U - 1600 x 900 -16GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/8pxb6334cn9nht9jrh97q/4000360034-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP 17.3\" HD+ Touchscreen Laptop - AMD Ryzen 5 7430U - 1600 x 900 -16GB Memory - 1TB SSD - Windows 11 Home",
+      "preDiscountPrice": 599.99,
+      "price": 449.99,
+      "productId": "4000360034",
+      "promotions": [
+        {
+          "description": "After $150 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/hp-173-hd-touchscreen-laptop---amd-ryzen-5-7430u---1600-x-900--16gb-memory---1tb-ssd---windows-11-home.product.4000360034.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.93,
+        "reviewCount": 217,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Acer Aspire 3 15.6\" Touchscreen Laptop - AMD Ryzen 5 7520U - FHD (1920x1080) - Windows 11",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/npf4vhbmkbmzb3bknrbfm9r/1815291-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Acer Aspire 3 15.6\" Touchscreen Laptop - AMD Ryzen 5 7520U - FHD (1920x1080) - Windows 11",
+      "preDiscountPrice": 499.99,
+      "price": 399.99,
+      "productId": "4000251732",
+      "promotions": [
+        {
+          "description": "After $100 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/acer-aspire-3-156-touchscreen-laptop---amd-ryzen-5-7520u---fhd-1920x1080---windows-11.product.4000251732.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.27,
+        "reviewCount": 22,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Copilot+ PC",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Acer Aspire 14\" AI Copilot+ PC - Intel Core Ultra 5 226V – WUXGA (1920 x 1200) Touchscreen Display - 16GB RAM - 1TB SSD - Windows 11 Home – Steel Gray",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/86z6r5x5w8fbgtkqt2twfrr/4000344777-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Acer Aspire 14\" AI Copilot+ PC - Intel Core Ultra 5 226V – WUXGA (1920 x 1200) Touchscreen Display - 16GB RAM - 1TB SSD - Windows 11 Home – Steel Gray",
+      "preDiscountPrice": 699.99,
+      "price": 499.99,
+      "productId": "4000344777",
+      "promotions": [
+        {
+          "description": "After $200 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/acer-aspire-14-ai-copilot-pc---intel-core-ultra-5-226v--wuxga-1920-x-1200-touchscreen-display---16gb-ram---1tb-ssd---windows-11-home--steel-gray.product.4000344777.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.76,
+        "reviewCount": 21,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP OmniBook 5 16\" 2K Touchscreen Laptop - Intel Core Ultra 9 285H - 1920 x 1200 - 32GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/b89fr5fprshpkzjznwjx56rz/4000369340-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP OmniBook 5 16\" 2K Touchscreen Laptop - Intel Core Ultra 9 285H - 1920 x 1200 - 32GB Memory - 1TB SSD - Windows 11 Home",
+      "preDiscountPrice": 1149.99,
+      "price": 1049.99,
+      "productId": "4000369340",
+      "promotions": [
+        {
+          "description": "After $100 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/hp-omnibook-5-16-2k-touchscreen-laptop---intel-core-ultra-9-285h---1920-x-1200---32gb-memory---1tb-ssd---windows-11-home.product.4000369340.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.28,
+        "reviewCount": 167,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP 15.6\" FHD Touchscreen Laptop - Intel Core 5 120U - 1920 x 1080 - 16GB Memory - 512GB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/ms7z9h65fz3pp9g3bmxr4537/4000398659-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP 15.6\" FHD Touchscreen Laptop - Intel Core 5 120U - 1920 x 1080 - 16GB Memory - 512GB SSD - Windows 11 Home",
+      "price": 599.99,
+      "productId": "4000398659",
+      "promotions": null,
+      "url": "https://www.costco.com/hp-156-fhd-touchscreen-laptop---intel-core-5-120u---1920-x-1080---16gb-memory---512gb-ssd---windows-11-home.product.4000398659.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.75,
+        "reviewCount": 8,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP 17.3\" HD+ Touchscreen Laptop - Intel Core 5 120U - (1600 x 900) - 16GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/5m4hx4t9gk578kv9qjxjng3/4000359789-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP 17.3\" HD+ Touchscreen Laptop - Intel Core 5 120U - (1600 x 900) - 16GB Memory - 1TB SSD - Windows 11 Home",
+      "price": 699.99,
+      "productId": "4000359789",
+      "promotions": null,
+      "url": "https://www.costco.com/hp-173-hd-touchscreen-laptop---intel-core-5-120u---1600-x-900---16gb-memory---1tb-ssd---windows-11-home.product.4000359789.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.86,
+        "reviewCount": 7,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell 16\" Laptop - AMD Ryzen 7 250 - FHD+ (1920 x 1200) Touchscreen - 32GB RAM - 2TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/t8tffs62rt8nj7k5mr64g59/4000372374-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell 16\" Laptop - AMD Ryzen 7 250 - FHD+ (1920 x 1200) Touchscreen - 32GB RAM - 2TB SSD - Windows 11 Home",
+      "preDiscountPrice": 899.99,
+      "price": 799.99,
+      "productId": "4000372374",
+      "promotions": [
+        {
+          "description": "After $100 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/dell-16-laptop---amd-ryzen-7-250---fhd-1920-x-1200-touchscreen---32gb-ram---2tb-ssd---windows-11-home.product.4000372374.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.36,
+        "reviewCount": 433,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell 16\" Touchscreen Laptop - Intel Core 7 150U - 1920 x 1200 - 16GB RAM - 1TB SSD - Windows 11",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/v7s8hfmgps8st5kbp3fg/4000372292-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell 16\" Touchscreen Laptop - Intel Core 7 150U - 1920 x 1200 - 16GB RAM - 1TB SSD - Windows 11",
+      "preDiscountPrice": 799.99,
+      "price": 599.99,
+      "productId": "4000372292",
+      "promotions": [
+        {
+          "description": "After $200 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/dell-16-touchscreen-laptop---intel-core-7-150u---1920-x-1200---16gb-ram---1tb-ssd---windows-11.product.4000372292.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.53,
+        "reviewCount": 188,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Instant Savings",
+          "type": "deal"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 7 7730U -  FHD (1920 x 1080) -  Windows 11",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/8hqb7w7mcwkq8b6wbr4358b/1826937-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 7 7730U -  FHD (1920 x 1080) -  Windows 11",
+      "preDiscountPrice": 599.99,
+      "price": 399.99,
+      "productId": "4000262474",
+      "promotions": [
+        {
+          "description": "After $200 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/dell-inspiron-156-touchscreen-laptop---amd-ryzen-7-7730u----fhd-1920-x-1080----windows-11.product.4000262474.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.67,
+        "reviewCount": 6,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Lenovo IdeaPad Slim 3i 15.3\" Touchscreen Laptop - Intel Core 5 210H - WUXGA (1920 x 1200) - Windows 11",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/7gpccx5b3b43krcjk9pp/4000363492-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Lenovo IdeaPad Slim 3i 15.3\" Touchscreen Laptop - Intel Core 5 210H - WUXGA (1920 x 1200) - Windows 11",
+      "preDiscountPrice": 699.99,
+      "price": 599.99,
+      "productId": "4000363492",
+      "promotions": [
+        {
+          "description": "After $100 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/lenovo-ideapad-slim-3i-153-touchscreen-laptop---intel-core-5-210h---wuxga-1920-x-1200---windows-11.product.4000363492.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.6,
+        "reviewCount": 5,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP OmniBook 5 16\" Touchscreen Laptop - Intel Core Ultra 5 225U - 2K 1920 x 1200 - 16GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/65338snt46xgqvc7zjxcbg8/4000361876-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP OmniBook 5 16\" Touchscreen Laptop - Intel Core Ultra 5 225U - 2K 1920 x 1200 - 16GB Memory - 1TB SSD - Windows 11 Home",
+      "price": 749.99,
+      "productId": "4000361876",
+      "promotions": null,
+      "url": "https://www.costco.com/hp-omnibook-5-16-touchscreen-laptop---intel-core-ultra-5-225u---2k-1920-x-1200---16gb-memory---1tb-ssd---windows-11-home.product.4000361876.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.35,
+        "reviewCount": 17,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Copilot+ PC",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP Omnibook 5 16\" AI Laptop - AMD Ryzen AI 7 350 - CoPilot+ PC - 2K (1920 x 1200) Touchscreen - 16GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/256hvvwssr5c67fvbnzmxhz/4000359615-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP Omnibook 5 16\" AI Laptop - AMD Ryzen AI 7 350 - CoPilot+ PC - 2K (1920 x 1200) Touchscreen - 16GB Memory - 1TB SSD - Windows 11 Home",
+      "preDiscountPrice": 799.99,
+      "price": 599.99,
+      "productId": "4000359615",
+      "promotions": [
+        {
+          "description": "After $200 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/hp-omnibook-5-16-ai-laptop---amd-ryzen-ai-7-350---copilot-pc---2k-1920-x-1200-touchscreen---16gb-memory---1tb-ssd---windows-11-home.product.4000359615.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 1.88,
+        "reviewCount": 8,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 5 7530U Processor - FHD (1920 x 1080) - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/s6sq3vp7jxxf87fwzpcggvx/4000358385-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 5 7530U Processor - FHD (1920 x 1080) - Windows 11 Home",
+      "price": 499.99,
+      "productId": "4000358385",
+      "promotions": null,
+      "url": "https://www.costco.com/dell-inspiron-156-touchscreen-laptop---amd-ryzen-5-7530u-processor---fhd-1920-x-1080---windows-11-home.product.4000358385.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.54,
+        "reviewCount": 13,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Acer Aspire 14\" AI Copilot+ PC – Intel Core Ultra 9 processor 288V – WUXGA (1920 x 1200) Touchscreen – 32GB RAM - 1TB SSD- Windows 11 Home - Steel Gray",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/8c2bgtc3qr8tpqmpgstfp2s/4000354774-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Acer Aspire 14\" AI Copilot+ PC – Intel Core Ultra 9 processor 288V – WUXGA (1920 x 1200) Touchscreen – 32GB RAM - 1TB SSD- Windows 11 Home - Steel Gray",
+      "price": 1099.99,
+      "productId": "4000354774",
+      "promotions": null,
+      "url": "https://www.costco.com/acer-aspire-14-ai-copilot-pc--intel-core-ultra-9-processor-288v--wuxga-1920-x-1200-touchscreen--32gb-ram---1tb-ssd--windows-11-home---steel-gray.product.4000354774.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.03,
+        "reviewCount": 39,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "MacBook Air Laptop (13-inch) - Apple M4 chip, Built for Apple Intelligence, 10-core CPU, 8-core GPU, 16GB Memory, 256GB SSD Storage",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/2qnnvjnfvkr2rgt2cvq2vq8/4000250599-847_starlight_1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "MacBook Air Laptop (13-inch) - Apple M4 chip, Built for Apple Intelligence, 10-core CPU, 8-core GPU, 16GB Memory, 256GB SSD Storage",
+      "price": 849.99,
+      "productId": "4000250599",
+      "promotions": [
+        {
+          "description": "Price valid through 2/15/26",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/macbook-air-laptop-13-inch---apple-m4-chip-built-for-apple-intelligence-10-core-cpu-8-core-gpu-16gb-memory-256gb-ssd-storage.product.4000250599.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 1.75,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Dell 16\" Laptop - Intel Core 7 150U - FHD+ (1920 x 1200) Touchscreen - 32GB RAM - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/bg8sg99xthr7fh67k25gct4/4000406529-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Dell 16\" Laptop - Intel Core 7 150U - FHD+ (1920 x 1200) Touchscreen - 32GB RAM - 1TB SSD - Windows 11 Home",
+      "price": 899.99,
+      "productId": "4000406529",
+      "promotions": null,
+      "url": "https://www.costco.com/dell-16-laptop---intel-core-7-150u---fhd-1920-x-1200-touchscreen---32gb-ram---1tb-ssd---windows-11-home.product.4000406529.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.86,
+        "reviewCount": 37,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Lenovo Legion 5i 16\" Gaming Laptop - Intel Core Ultra 9 275HX - GeForce RTX 5060 - WQXGA (2560x1600) - Windows 11 Home - 32GB RAM - 1TB SSD",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/wx6cbzrrh4zxnmpp6kmrtw/4000380973-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Lenovo Legion 5i 16\" Gaming Laptop - Intel Core Ultra 9 275HX - GeForce RTX 5060 - WQXGA (2560x1600) - Windows 11 Home - 32GB RAM - 1TB SSD",
+      "price": 1499.99,
+      "productId": "4000380973",
+      "promotions": null,
+      "url": "https://www.costco.com/lenovo-legion-5i-16-gaming-laptop---intel-core-ultra-9-275hx---geforce-rtx-5060---wqxga-2560x1600---windows-11-home---32gb-ram---1tb-ssd.product.4000380973.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.79,
+        "reviewCount": 19,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Copilot+ PC",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "ASUS Vivobook Flip 14\" OLED Touchscreen Copilot+ PC - Intel EVO Edition Powered by Intel Core Ultra 7 256V Series 2 Processor - Windows 11 - 16GB RAM - 1TB SSD",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/3c8fwgx6hq8prc7c4cr7gct/4000362441-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "ASUS Vivobook Flip 14\" OLED Touchscreen Copilot+ PC - Intel EVO Edition Powered by Intel Core Ultra 7 256V Series 2 Processor - Windows 11 - 16GB RAM - 1TB SSD",
+      "price": 899.99,
+      "productId": "4000362441",
+      "promotions": null,
+      "url": "https://www.costco.com/asus-vivobook-flip-14-oled-touchscreen-copilot-pc---intel-evo-edition-powered-by-intel-core-ultra-7-256v-series-2-processor---windows-11---16gb-ram---1tb-ssd.product.4000362441.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.42,
+        "reviewCount": 175,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Online Only",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP 14\" Chromebook Plus Laptop Bundle - Intel Core i3-N305 - (1920x1080) - Includes Sleeve & Wireless Mouse",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/qfv8nc6bxvcr9v2cp9mfcnsk/1825554-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP 14\" Chromebook Plus Laptop Bundle - Intel Core i3-N305 - (1920x1080) - Includes Sleeve & Wireless Mouse",
+      "price": 449.99,
+      "productId": "4000260598",
+      "promotions": null,
+      "url": "https://www.costco.com/hp-14-chromebook-plus-laptop-bundle---intel-core-i3-n305---1920x1080---includes-sleeve--wireless-mouse.product.4000260598.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.33,
+        "reviewCount": 6,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": null,
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Lenovo IdeaPad Slim 3x 15.3\" Touchscreen Copilot+ PC Laptop- Qualcomm Snapdragon X - WUXGA (1920x1200) - Windows 11 Home - 16GB RAM - 1TB SSD",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/2rcbcvvktrc989tjfchc54r/4000379412-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "Lenovo IdeaPad Slim 3x 15.3\" Touchscreen Copilot+ PC Laptop- Qualcomm Snapdragon X - WUXGA (1920x1200) - Windows 11 Home - 16GB RAM - 1TB SSD",
+      "price": 699.99,
+      "productId": "4000379412",
+      "promotions": null,
+      "url": "https://www.costco.com/lenovo-ideapad-slim-3x-153-touchscreen-copilot-pc-laptop--qualcomm-snapdragon-x---wuxga-1920x1200---windows-11-home---16gb-ram---1tb-ssd.product.4000379412.html"
+    },
+    {
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 3.53,
+        "reviewCount": 19,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "availabilityMessage": "Available",
+      "badges": [
+        {
+          "label": "Copilot+ PC",
+          "type": "limited_time"
+        }
+      ],
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "HP OmniBook 7 Flip 16\" 2-in-1 AI Laptop - Intel Evo Platform Powered by Intel Core Ultra 7 258V - Copilot+ PC - 3K OLED Touchscreen - 32GB Memory - 1TB SSD - Windows 11 Home",
+          "url": "https://bfasset.costco-static.com/U447IH35/as/23kffmwjt59fcfgmnpt4kc37/4000355164-847__1?auto=webp&format=jpg&width=350&height=350&fit=bounds&canvas=350,350"
+        }
+      ],
+      "name": "HP OmniBook 7 Flip 16\" 2-in-1 AI Laptop - Intel Evo Platform Powered by Intel Core Ultra 7 258V - Copilot+ PC - 3K OLED Touchscreen - 32GB Memory - 1TB SSD - Windows 11 Home",
+      "preDiscountPrice": 1299.99,
+      "price": 999.99,
+      "productId": "4000355164",
+      "promotions": [
+        {
+          "description": "After $300 OFF",
+          "type": "Instant Savings"
+        }
+      ],
+      "url": "https://www.costco.com/hp-omnibook-7-flip-16-2-in-1-ai-laptop---intel-evo-platform-powered-by-intel-core-ultra-7-258v---copilot-pc---3k-oled-touchscreen---32gb-memory---1tb-ssd---windows-11-home.product.4000355164.html"
+    }
+  ],
+  "searchMetadata": {
+    "query": "laptop",
+    "resultsDisplayed": 24,
+    "searchType": "keyword",
+    "searchUrl": "",
+    "totalResults": 144
+  }
+}

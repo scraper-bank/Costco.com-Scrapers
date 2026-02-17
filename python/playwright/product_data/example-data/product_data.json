@@ -1,0 +1,186 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 3.53,
+    "reviewCount": 188,
+    "worstRating": 1
+  },
+  "availability": "in_stock",
+  "brand": "Dell",
+  "category": "Windows Laptops",
+  "currency": "USD",
+  "description": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 7 7730U -  FHD (1920 x 1080) -  Windows 11, AMD Ryzen 7 7730U (8-Core) Processor, Realtek Wi-Fi 5 + and Bluetooth 5.0, Integrated AMD Radeon™ Graphics, 512GB PCIe® NVMe™ M.2 Solid State Drive, Microsoft® Windows 11 Home",
+  "features": [
+    "AMD Ryzen 7 7730U (8-Core) Processor",
+    "Realtek Wi-Fi 5 + and Bluetooth 5.0",
+    "Integrated AMD Radeon™ Graphics",
+    "512GB PCIe® NVMe™ M.2 Solid State Drive",
+    "Microsoft® Windows 11 Home"
+  ],
+  "images": [
+    {
+      "alt_text": "Enlarge Product Preview 1",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/8hqb7w7mcwkq8b6wbr4358b/1826937-847__1?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 2",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/cvsr468tvr39wqqxvmcw33cn/1826937-847__2?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 3",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/frfc6gwpxf57jg6gst949b7/1826937-847__3?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 4",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/g9snmjj9jsrbjw99spwmkrcq/1826937-847__4?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 5",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/wb5594ph6sxqt6sskgs73bk/1826937-847__5?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 6",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/sjs57666ntxnqt8nfvkxphcr/1826937-847__6?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 7",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/k66rxj6n78nzbrqkkqmhs45q/1826937-847__7?auto=webp&format=jpg"
+    },
+    {
+      "alt_text": "Enlarge Product Preview 8",
+      "url": "https://bfasset.costco-static.com/U447IH35/as/97n9tc6fh8np6knp3pkmxkp/1826937-847__8?auto=webp&format=jpg"
+    }
+  ],
+  "name": "Dell Inspiron 15.6\" Touchscreen Laptop - AMD Ryzen 7 7730U -  FHD (1920 x 1080) -  Windows 11",
+  "preDiscountPrice": 599.99,
+  "price": 399.99,
+  "productId": "4000262474",
+  "reviews": [],
+  "seller": {
+    "name": "Costco Wholesale",
+    "rating": null,
+    "url": "https://www.costco.com"
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "1826937"
+    }
+  ],
+  "specifications": [
+    {
+      "key": "Bluetooth Version",
+      "value": "Bluetooth 5.0"
+    },
+    {
+      "key": "Brand",
+      "value": "Dell"
+    },
+    {
+      "key": "Color",
+      "value": "Black"
+    },
+    {
+      "key": "Features",
+      "value": "Bluetooth"
+    },
+    {
+      "key": "Features",
+      "value": "Integrated Webcam"
+    },
+    {
+      "key": "Features",
+      "value": "Touchscreen"
+    },
+    {
+      "key": "Generation",
+      "value": "AMD Ryzen 7th Generation"
+    },
+    {
+      "key": "Graphics",
+      "value": "AMD Radeon"
+    },
+    {
+      "key": "Memory (RAM)",
+      "value": "16 GB"
+    },
+    {
+      "key": "Memory Card Slot",
+      "value": "1x SD Memory Card Reader"
+    },
+    {
+      "key": "Model",
+      "value": "i3535-A813BLK-PUS"
+    },
+    {
+      "key": "Number of Audio Ports",
+      "value": "1x Headphone/Microphone Combo Jack"
+    },
+    {
+      "key": "Number of Ethernet Ports",
+      "value": "-"
+    },
+    {
+      "key": "Number of HDMI Ports",
+      "value": "1x HDMI 1.4 Output"
+    },
+    {
+      "key": "Number of Thunderbolt Ports",
+      "value": "-"
+    },
+    {
+      "key": "Number of USB-A Ports",
+      "value": "2 Ports (1x USB-A 3.2, 1x USB-A 2.0)"
+    },
+    {
+      "key": "Number of USB-C Ports",
+      "value": "1 Port (1x USB-C 3.2)"
+    },
+    {
+      "key": "Operating System",
+      "value": "Windows OS"
+    },
+    {
+      "key": "Optical Drive",
+      "value": "No Optical Drive"
+    },
+    {
+      "key": "Processor",
+      "value": "AMD Ryzen 7"
+    },
+    {
+      "key": "Processor Brand",
+      "value": "AMD"
+    },
+    {
+      "key": "Screen Resolution",
+      "value": "1920 x 1080"
+    },
+    {
+      "key": "Screen Size",
+      "value": "15.6 in."
+    },
+    {
+      "key": "SSD Size",
+      "value": "512 GB"
+    },
+    {
+      "key": "Storage Drive Type",
+      "value": "SSD"
+    },
+    {
+      "key": "Webcam Resolution",
+      "value": "720p"
+    },
+    {
+      "key": "Wireless Networking",
+      "value": "Wi-Fi 5"
+    }
+  ],
+  "url": "https://www.costco.com/p/-/dell-inspiron-156-touchscreen-laptop-amd-ryzen-7-7730u-fhd-1920-x-1080-windows-11/4000262474",
+  "videos": [
+    {
+      "url": "https://cdn.cs.1worldsync.com/syndication/mediaserverredirect/f3567525ebe2b239c344dbde5e9bdb69/original.mp4"
+    }
+  ]
+}
